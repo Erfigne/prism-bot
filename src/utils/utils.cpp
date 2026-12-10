@@ -161,7 +161,7 @@ std::vector<std::string> Utils::splitByChar(std::string str, char splitChar) {
 }
 
 std::string Utils::getTexture() {
-    cocos2d::ccColor3B color = Mod::get()->getSettingValue<cocos2d::ccColor3B>("background_color");
+    cocos2d::ccColor3B color = Mod::get()->getSettingValue<cocos2d::ccColor3B>("menu_color");
     
 	std::string texture = color == ccc3(51, 68, 153) ? "GJ_square02.png" : "GJ_square06.png";
 
@@ -183,7 +183,7 @@ std::string Utils::getSimplifiedString(std::string str) {
 }
 
 void Utils::setBackgroundColor(cocos2d::CCNodeRGBA* bg) {
-    cocos2d::ccColor3B color = Mod::get()->getSettingValue<cocos2d::ccColor3B>("background_color");
+    cocos2d::ccColor3B color = Mod::get()->getSettingValue<cocos2d::ccColor3B>("menu_color");
 
 	if (color == ccc3(51, 68, 153))
 		color = ccc3(255, 255, 255);
