@@ -16,14 +16,6 @@ jobs:
           os: windows-latest
           build-type: RelWithDebInfo
 
-        - name: Android32
-          os: ubuntu-latest
-          target: Android32
-
-        - name: Android64
-          os: ubuntu-latest
-          target: Android64
-
     name: ${{ matrix.config.name }}
     runs-on: ${{ matrix.config.os }}
 
@@ -36,7 +28,7 @@ jobs:
           bindings: geode-sdk/bindings
           build-config: ${{ matrix.config.build-type || 'Release' }}
           export-pdb: true
-          bindings-ref: main
+          bindings-ref: 1605f500d053f8de122bf5c7dc6d17c24866e02e
           combine: true
           target: ${{ matrix.config.target }}
 
