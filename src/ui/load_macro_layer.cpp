@@ -384,7 +384,7 @@ void LoadMacroLayer::addList(bool refresh, float prevScroll) {
 	if (refresh)
 		contentLayer->setPositionY(prevScroll);
 
-	cocos2d::ccColor3B color = Mod::get()->getSettingValue<cocos2d::ccColor3B>("background_color");
+	cocos2d::ccColor3B color = Mod::get()->getSettingValue<cocos2d::ccColor3B>("menu_color");
 
 	CCArray* children = contentLayer->getChildren();
 	int it = 0;
