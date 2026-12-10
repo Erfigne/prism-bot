@@ -30,6 +30,7 @@ jobs:
           export-pdb: true
           bindings-ref: 1605f500d053f8de122bf5c7dc6d17c24866e02e
           combine: true
+          configure-args: -DSKIP_BUILDING_CODEGEN=OFF
           target: ${{ matrix.config.target }}
 
   package:
